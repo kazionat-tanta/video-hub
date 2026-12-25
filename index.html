@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>أحمد سلامه — السلاسل</title>
-<meta name="description" content="ثلاث عشرة سلسلة من إعداد أحمد سلامه: أذكار، التنمية، خريطة الحكاية، العلامة، أمة العظماء، مواقف، تاريخ الأمة باختصار، أقوال الحكماء، علوم هندسية، عالم بكسِل، دروس رابعة ابتدائي، سلسلة الحاسب الآلي، شركة الفواكه.">
+<meta name="description" content="اثنتا عشرة سلسلة من إعداد أحمد سلامه، كلها بتتفرج من الموبايل من غير تطبيق.">
 <meta name="theme-color" content="#0e0f11">
 <meta property="og:type" content="website">
 <meta property="og:title" content="أحمد سلامه — السلاسل">
-<meta property="og:description" content="ثلاث عشرة سلسلة، كلها بتتفرج من الموبايل.">
+<meta property="og:description" content="اثنتا عشرة سلسلة، كلها بتتفرج من الموبايل.">
 <meta property="og:url" content="https://kazionat-tanta.github.io/video-hub/">
 <meta name="twitter:card" content="summary">
 <style>
@@ -118,7 +118,6 @@
     <a class="tab" href="https://kazionat-tanta.github.io/mawqif-series/">مواقف</a>
     <a class="tab" href="https://kazionat-tanta.github.io/tarikh-omma/">تاريخ الأمة</a>
     <a class="tab" href="https://kazionat-tanta.github.io/aqwal/">أقوال الحكماء</a>
-    <a class="tab" href="https://kazionat-tanta.github.io/eng-rokia/">علوم هندسية</a>
     <a class="tab" href="https://kazionat-tanta.github.io/pixel-alam/">عالم بكسِل</a>
     <a class="tab" href="https://kazionat-tanta.github.io/doros-4/">دروس رابعة</a>
     <a class="tab" href="https://kazionat-tanta.github.io/video-hub/ict/">ICT — Grade 4</a>
@@ -132,7 +131,7 @@
 <div class="wrap">
   <header>
     <h1>أحمد سلامه</h1>
-    <p class="lede">ثلاث عشرة سلسلة، كلها بتتفرج من الموبايل من غير تطبيق.</p>
+    <p class="lede">اثنتا عشرة سلسلة، كلها بتتفرج من الموبايل من غير تطبيق.</p>
     <div class="rule"></div>
   </header>
 
@@ -232,16 +231,6 @@
       </div>
       <span class="chev">‹</span>
     </a>
-    <a class="card" href="https://kazionat-tanta.github.io/eng-rokia/" style="--accent:#16A34A">
-      <div class="card-body">
-        <div class="card-top">
-          <span class="cname">علوم هندسية</span>
-          <span class="count">8 حلقات</span>
-        </div>
-        <p class="cdesc">سلسلة إشارات السكة الحديد المصرية.</p>
-      </div>
-      <span class="chev">‹</span>
-    </a>
     <a class="card" href="https://kazionat-tanta.github.io/pixel-alam/" style="--accent:#1B6EF3">
       <div class="card-body">
         <div class="card-top">
@@ -287,7 +276,8 @@
 <script>
 (function(){
   var URL_ = "https://kazionat-tanta.github.io/video-hub/";
-  var T = "أحمد سلامه — ثلاث عشرة سلسلة:\nأذكار، التنمية والصحة النفسية، خريطة الحكاية، العلامة، أمة العظماء، مواقف، تاريخ الأمة باختصار، أقوال الحكماء، علوم هندسية، عالم بكسِل، دروس رابعة ابتدائي، سلسلة الحاسب الآلي، شركة الفواكه.\n" + URL_;
+  var names = Array.from(document.querySelectorAll(".cards .cname")).map(function(el){return el.textContent.trim();});
+  var T = "أحمد سلامه — " + names.length + " سلسلة:\n" + names.join("، ") + ".\n" + URL_;
   document.getElementById("wa").href = "https://wa.me/?text=" + encodeURIComponent(T);
 })();
 </script>
